@@ -8,7 +8,6 @@ html {
 }
 body {
   background: #eee;
-  padding: 0 16px;
 }
 
 header {
@@ -69,7 +68,8 @@ footer p {
 
 form {
   position: relative;
-  width: 480px;
+  max-width: 480px;
+  width: -webkit-fill-available;
   margin: 30px auto 20px auto;
   background: #fff;
   padding: 15px;
